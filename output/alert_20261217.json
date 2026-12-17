@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-12-17T15:26:13.740479+09:00",
+  "target_date": "2026-12-17",
+  "model": "ridge_market_proxy",
+  "results": [
+    {
+      "name": "유진테크",
+      "ticker": "084370.KQ",
+      "sox_ret": 0.059923964537405006,
+      "open": 77700.0,
+      "today_open": 77700.0,
+      "prediction": 0.005061631157330198,
+      "predicted_intraday": 0.005061631157330198,
+      "predicted_close": 78093.28874092456,
+      "uncertainty": 0.04262555502097093,
+      "range_low_68": 74781.28311579512,
+      "range_high_68": 81405.29436605399,
+      "corr": 0.06606440349862241,
+      "train_n": 504,
+      "feature_n": 10,
+      "feature_names": [
+        "sox_ret",
+        "nasdaq_ret",
+        "usdkrw_ret",
+        "dxy_ret",
+        "vix_ret",
+        "kospi_ret",
+        "kosdaq_ret",
+        "samsung_ret",
+        "skhynix_ret",
+        "semi_etf_ret"
+      ],
+      "model": "ridge_multi_factor"
+    },
+    {
+      "name": "원익IPS",
+      "ticker": "240810.KQ",
+      "sox_ret": 0.059923964537405006,
+      "open": 76200.0,
+      "today_open": 76200.0,
+      "prediction": 0.003703599534297829,
+      "predicted_intraday": 0.003703599534297829,
+      "predicted_close": 76482.2142845135,
+      "uncertainty": 0.04400348643894178,
+      "range_low_68": 73129.14861786613,
+      "range_high_68": 79835.27995116086,
+      "corr": 0.024903465323171874,
+      "train_n": 504,
+      "feature_n": 10,
+      "feature_names": [
+        "sox_ret",
+        "nasdaq_ret",
+        "usdkrw_ret",
+        "dxy_ret",
+        "vix_ret",
+        "kospi_ret",
+        "kosdaq_ret",
+        "samsung_ret",
+        "skhynix_ret",
+        "semi_etf_ret"
+      ],
+      "model": "ridge_multi_factor"
+    }
+  ],
+  "message": "SOX 다중변수 아침 분석 알림\n대상일: 2026-12-17 (KST)\n\n유진테크 (084370.KQ)\n전일 SOX: +5.99%\n당일 시가: 77,700원\n예상 장중수익률: +0.51%\n예상 종가: 78,093원\n통계 범위: 74,781~81,405원\n판정: 상승 우위\n모델: Ridge 시장변수 | 변수 10개 | SOX 상관 +0.066\n\n원익IPS (240810.KQ)\n전일 SOX: +5.99%\n당일 시가: 76,200원\n예상 장중수익률: +0.37%\n예상 종가: 76,482원\n통계 범위: 73,129~79,835원\n판정: 상승 우위\n모델: Ridge 시장변수 | 변수 10개 | SOX 상관 +0.025\n\n사용 변수: SOX·환율·나스닥·VIX·KOSPI·KOSDAQ·삼성전자·SK하이닉스·반도체 ETF\n※ 실제 외국인·기관 수급 데이터는 사용하지 않습니다.\n※ 연구·분석용 알림이며 투자 권유나 주문 신호가 아닙니다."
+}
