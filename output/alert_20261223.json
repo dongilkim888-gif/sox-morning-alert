@@ -1,0 +1,66 @@
+{
+  "created_at": "2026-12-23T15:26:24.192787+09:00",
+  "target_date": "2026-12-23",
+  "model": "ridge_market_proxy",
+  "results": [
+    {
+      "name": "유진테크",
+      "ticker": "084370.KQ",
+      "sox_ret": 0.0,
+      "open": 74000.0,
+      "today_open": 74000.0,
+      "prediction": -0.00600094416367696,
+      "predicted_intraday": -0.00600094416367696,
+      "predicted_close": 73555.93013188792,
+      "uncertainty": 0.042632440556540495,
+      "range_low_68": 70401.12953070391,
+      "range_high_68": 76710.7307330719,
+      "corr": 0.0641558103464664,
+      "train_n": 504,
+      "feature_n": 10,
+      "feature_names": [
+        "sox_ret",
+        "nasdaq_ret",
+        "usdkrw_ret",
+        "dxy_ret",
+        "vix_ret",
+        "kospi_ret",
+        "kosdaq_ret",
+        "samsung_ret",
+        "skhynix_ret",
+        "semi_etf_ret"
+      ],
+      "model": "ridge_multi_factor"
+    },
+    {
+      "name": "원익IPS",
+      "ticker": "240810.KQ",
+      "sox_ret": 0.0,
+      "open": 71900.0,
+      "today_open": 71900.0,
+      "prediction": -0.007500304678140387,
+      "predicted_intraday": -0.007500304678140387,
+      "predicted_close": 71360.72809364171,
+      "uncertainty": 0.04403924030299483,
+      "range_low_68": 68194.30671585638,
+      "range_high_68": 74527.14947142704,
+      "corr": 0.023278166043337354,
+      "train_n": 504,
+      "feature_n": 10,
+      "feature_names": [
+        "sox_ret",
+        "nasdaq_ret",
+        "usdkrw_ret",
+        "dxy_ret",
+        "vix_ret",
+        "kospi_ret",
+        "kosdaq_ret",
+        "samsung_ret",
+        "skhynix_ret",
+        "semi_etf_ret"
+      ],
+      "model": "ridge_multi_factor"
+    }
+  ],
+  "message": "SOX 다중변수 아침 분석 알림\n대상일: 2026-12-23 (KST)\n\n유진테크 (084370.KQ)\n전일 SOX: +0.00%\n당일 시가: 74,000원\n예상 장중수익률: -0.60%\n예상 종가: 73,556원\n통계 범위: 70,401~76,711원\n판정: 하락 우위\n모델: Ridge 시장변수 | 변수 10개 | SOX 상관 +0.064\n\n원익IPS (240810.KQ)\n전일 SOX: +0.00%\n당일 시가: 71,900원\n예상 장중수익률: -0.75%\n예상 종가: 71,361원\n통계 범위: 68,194~74,527원\n판정: 하락 우위\n모델: Ridge 시장변수 | 변수 10개 | SOX 상관 +0.023\n\n사용 변수: SOX·환율·나스닥·VIX·KOSPI·KOSDAQ·삼성전자·SK하이닉스·반도체 ETF\n※ 실제 외국인·기관 수급 데이터는 사용하지 않습니다.\n※ 연구·분석용 알림이며 투자 권유나 주문 신호가 아닙니다."
+}
