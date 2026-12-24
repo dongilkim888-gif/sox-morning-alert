@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-23",
-  "n": 44,
+  "as_of": "2026-12-24",
+  "n": 46,
   "by_stock": {
     "원익IPS": {
-      "n": 22,
-      "mae_pct_points": 4.613589,
-      "mae_krw": 4116.45,
-      "direction_accuracy_all": 0.545455,
-      "direction_accuracy_nonflat": 0.545455,
-      "range_68_coverage": 0.590909,
-      "mean_error_pct_points": 1.502187
+      "n": 23,
+      "mae_pct_points": 4.478914,
+      "mae_krw": 3983.68,
+      "direction_accuracy_all": 0.565217,
+      "direction_accuracy_nonflat": 0.565217,
+      "range_68_coverage": 0.608696,
+      "mean_error_pct_points": 1.50279
     },
     "유진테크": {
-      "n": 22,
-      "mae_pct_points": 4.747741,
-      "mae_krw": 4843.02,
-      "direction_accuracy_all": 0.590909,
-      "direction_accuracy_nonflat": 0.590909,
-      "range_68_coverage": 0.681818,
-      "mean_error_pct_points": 2.804673
+      "n": 23,
+      "mae_pct_points": 4.645437,
+      "mae_krw": 4704.92,
+      "direction_accuracy_all": 0.608696,
+      "direction_accuracy_nonflat": 0.608696,
+      "range_68_coverage": 0.695652,
+      "mean_error_pct_points": 2.786851
     }
   }
 }
